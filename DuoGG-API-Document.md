@@ -1,5 +1,3 @@
-# DuoGG API
-
 ## POST - `/Login?name={name}`
 
 ### Argument
