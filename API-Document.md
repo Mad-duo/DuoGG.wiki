@@ -39,5 +39,6 @@
 ### Custom Response Errors
 * 512 : Invalid Object
 * 513 : Invalid Argument
-* 514 : Already Added
-* 515 : Not Found
+* 514 : Already Login
+* 515 : Already Added
+* 516 : Not Found
