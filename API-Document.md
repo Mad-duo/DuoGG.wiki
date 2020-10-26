@@ -1,4 +1,4 @@
-## POST - `/Login?name={name}`
+## POST - `/Auth/Login?name={name}`
 
 ### Argument
 * name: Summoner Name
@@ -41,4 +41,14 @@
 * 513 : Invalid Argument
 * 514 : Already Login
 * 515 : Already Added
+* 516 : Not Found
+
+---
+
+## POST - `/Auth/Logout`
+
+### Response Errors
+* 400 : Bad Request
+* 401 : Unauthorized
+* 512 : Invalid Object
 * 516 : Not Found
