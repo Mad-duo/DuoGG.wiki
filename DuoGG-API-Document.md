@@ -4,7 +4,7 @@
 
 ---
 
-## `/Login?name={name}`
+## POST - `/Login?name={name}`
 
 ### Argument
 * name: 로그인 시도할 닉네임
