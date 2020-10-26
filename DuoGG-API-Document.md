@@ -1,13 +1,29 @@
 # DuoGG API
 
-현재는 로컬 기준입니다.
-
----
-
 ## POST - `/Login?name={name}`
 
 ### Argument
-* name: 로그인 시도할 닉네임
+* name: Summoner Name
+
+### Return Value
+* id (String) : Encrypted summoner ID. Max length 63 characters.
+* puuid (String) : Encrypted PUUID. Exact length of 78 characters.
+* accountId (String) : Encrypted account ID. Max length 56 characters.
+* name (String) : Summoner name.
+* leagues (League Array) : Summoner Leagues Info
+  * leagueId (String)
+  * summonerId (String) : Player's encrypted summonerId.
+  * summonerName (String)
+  * queueType (String)
+  * tier (String)
+  * rank (String)
+  * leaguePoints (Int)
+  * wins (Int) : Winning team on Summoners Rift.
+  * losses (Int) Losing team on Summoners Rift.
+  * hotStreak (Boolean)
+  * veteran (Boolean)
+  * freshBlood (Boolean)
+  * inactive (Boolean)
 
 ### Riot Response Errors
 * 400 : Bad Request
