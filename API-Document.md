@@ -47,6 +47,9 @@
 
 ## POST - `/Auth/Logout`
 
+### Return Value
+* 200 : Ok
+
 ### Response Errors
 * 400 : Bad Request
 * 401 : Unauthorized
