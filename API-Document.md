@@ -53,5 +53,3 @@
 ### Response Errors
 * 400 : Bad Request
 * 401 : Unauthorized
-* 512 : Invalid Object
-* 516 : Not Found
